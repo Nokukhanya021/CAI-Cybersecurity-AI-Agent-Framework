@@ -17,6 +17,14 @@ Deployment and configuration of a bug-bounty-ready AI agent framework supporting
 4. Integrate MCP tools with agents
 5. Run agents against CTF challenges
 
+## Evidence
+
+**Screenshot 1:** CAI framework deployed with command reference and agent management options visible.
+![CAI Setup](setup_evidence.png)
+
+**Screenshot 2:** Parallel agents (red_teamer, network_traffic_analyzer) configured, MCP tools integrated, and the agent responding after switching to gemini-2.5-flash.
+![Agent Run](agent_run_evidence.png)
+
 ##  Skills Demonstrated
 - AI Agent Development & Deployment
 - Multi-Agent Configuration
